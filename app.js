@@ -16,12 +16,10 @@
       var app = a.getAttribute('data-app');
       if (app) a.href = '../' + app + '/';
     });
-    document.querySelectorAll('.js-staff').forEach(function (a) {
-      var pkg = a.getAttribute('data-pkg');
-      if (pkg) a.href = '../staff/#/p/' + pkg;
+    document.querySelectorAll('.js-emp').forEach(function (a) {
+      var emp = a.getAttribute('data-emp');
+      if (emp) a.href = '../' + emp + '/';
     });
-  } else if (location.protocol === 'file:') {
-    // 本地双击打开时无法用相对路径跳转服务器，保持 HTML 里的 IP 地址
   }
 
   var items = document.querySelectorAll('.reveal');

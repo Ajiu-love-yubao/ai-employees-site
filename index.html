@@ -20,7 +20,6 @@
     </a>
     <nav class="nav-links" aria-label="页面导航">
       <a href="#employees">AI 员工</a>
-      <a href="#packages">岗位包</a>
       <a href="#why">为什么用</a>
       <a href="#how">怎么用</a>
     </nav>
@@ -35,7 +34,7 @@
   <div class="wrap hero-in">
     <div class="hero-badge reveal"><span class="dot"></span>已有 15 位 AI 员工上岗 · 持续增加中</div>
     <h1 class="reveal">你的私人<span class="grad">AI助理</span></h1>
-    <p class="hero-sub reveal">电商客服、商品上架、订单日报；外贸询盘、开发信、报价单、客户跟单——<br class="pc-only">流程固定、天天重复的工作，让 AI 员工替你干。</p>
+    <p class="hero-sub reveal">电商、外贸、代账、货代、门店、工厂、工程、招聘、内勤……<br class="pc-only">流程固定、天天重复的工作，让 AI 员工替你干。</p>
     <div class="hero-actions reveal">
       <a class="btn btn-primary" href="#employees">看看我的 AI 员工</a>
       <a class="btn btn-ghost" href="#how">怎么用</a>
@@ -176,93 +175,586 @@
       </div>
     </article>
 
-    <!-- 岗位包 AI 员工 -->
-    <div class="pkg-block" id="packages">
-      <div class="pkg-block-head reveal">
-        <h3>岗位包 AI 员工 <span>13 个标准岗位包 · 按岗位上岗</span></h3>
-        <p>同一个工作台里 13 个行业的岗位包：每个都有流程工具、待办提醒、知识库问答。默认「AI 出草稿、人确认发送」，不填 API Key 也能用模板兜底。</p>
+    <!-- 代账 AI 员工 -->
+    <article class="emp emp-v reveal" style="--c:#0d9488;--c2:#69bdb5;--c-soft:#e7f4f3;--c-line:#b6dfdb">
+      <div class="emp-top">
+        <div class="emp-avatar" aria-hidden="true"><span class="emp-char">账</span></div>
+        <div class="emp-title">
+          <div class="emp-role">财税行业 · 代账会计助理</div>
+          <h3>代账 AI 员工</h3>
+          <p class="emp-desc">给代账 / 财税公司用的 AI 助理：把每月收票、催票、报税提醒、客户答疑和经营简报这些固定活接过来。会计只做复核和终审申报。</p>
+        </div>
+        <div class="emp-cta">
+          <a class="btn btn-emp js-emp" data-emp="daizhang" href="http://39.104.13.3/daizhang/" target="_blank" rel="noopener">立即使用 <span aria-hidden="true">→</span></a>
+          <span class="emp-cta-note">需登录密码 · 向管理员获取</span>
+        </div>
       </div>
-      <div class="sp-grid">
-        <article class="sp-card reveal">
-          <div class="sp-hd"><span class="sp-ico" style="background:#0d9488">账</span><div><h4>代账助理</h4><small>缺票催收 · 发票台账 · 报税提醒 · 月度简报</small></div></div>
-          <p>给代账 / 财税公司：缺票清单与催收、发票入台账、报税提醒、客户经营简报、常见问题答疑。</p>
-          <div class="sp-mods"><span>缺票清单与催收</span><span>发票入台账</span><span>报税提醒</span><span>报税期提醒话术</span><span>客户月度简报</span></div>
-          <a class="sp-link js-staff" data-pkg="daizhang" href="http://39.104.13.3/staff/#/p/daizhang" target="_blank" rel="noopener">立即使用 →</a>
-        </article>
-        <article class="sp-card reveal">
-          <div class="sp-hd"><span class="sp-ico" style="background:#0369a1">运</span><div><h4>货代单证员</h4><small>托书抽取 · 单证模板 · 提单核对 · 轨迹答复</small></div></div>
-          <p>给货代 / 国际物流 / 报关行：托书抽成结构化单、订舱 / 提单 / 装箱单 / 发票模板、提单字段核对、轨迹回复、对账与异常。</p>
-          <div class="sp-mods"><span>托书抽取</span><span>单证模板</span><span>提单字段核对</span><span>轨迹答复</span><span>对账与异常</span></div>
-          <a class="sp-link js-staff" data-pkg="huodai" href="http://39.104.13.3/staff/#/p/huodai" target="_blank" rel="noopener">立即使用 →</a>
-        </article>
-        <article class="sp-card reveal">
-          <div class="sp-hd"><span class="sp-ico" style="background:#0891b2">薪</span><div><h4>人事薪酬助理</h4><small>入离职资料 · 工资条答疑 · 社保增减员</small></div></div>
-          <p>给人事代理 / 薪酬外包 / 工厂人事：入离职资料核对、工资条答疑、社保增减员提醒、考勤汇总、政策变动通知。</p>
-          <div class="sp-mods"><span>入离职资料核对</span><span>工资条答疑</span><span>社保增减员提醒</span><span>考勤汇总</span><span>政策变动通知</span></div>
-          <a class="sp-link js-staff" data-pkg="renshi" href="http://39.104.13.3/staff/#/p/renshi" target="_blank" rel="noopener">立即使用 →</a>
-        </article>
-        <article class="sp-card reveal">
-          <div class="sp-hd"><span class="sp-ico" style="background:#e11d48">店</span><div><h4>门店前台客服</h4><small>咨询答疑 · 预约回访 · 评价回复 · 到店日报</small></div></div>
-          <p>给口腔 / 医美 / 教培 / 健身 / 宠物 / 月子中心等门店：咨询答疑、预约提醒与回访、评价回复、活动通知、到店日报。</p>
-          <div class="sp-mods"><span>咨询答疑</span><span>预约提醒与回访</span><span>评价回复</span><span>活动通知</span><span>到店日报</span></div>
-          <a class="sp-link js-staff" data-pkg="mendian" href="http://39.104.13.3/staff/#/p/mendian" target="_blank" rel="noopener">立即使用 →</a>
-        </article>
-        <article class="sp-card reveal">
-          <div class="sp-hd"><span class="sp-ico" style="background:#ea580c">营</span><div><h4>本地生活运营</h4><small>团购上架文案 · 短视频脚本 · 月度报告</small></div></div>
-          <p>给代运营 / 连锁总部：团购套餐上架文案、批量评价回复、短视频脚本、月度经营报告、达人邀约话术。</p>
-          <div class="sp-mods"><span>团购套餐上架文案</span><span>批量评价回复</span><span>短视频脚本</span><span>月度经营报告</span><span>达人邀约话术</span></div>
-          <a class="sp-link js-staff" data-pkg="bendi" href="http://39.104.13.3/staff/#/p/bendi" target="_blank" rel="noopener">立即使用 →</a>
-        </article>
-        <article class="sp-card reveal">
-          <div class="sp-hd"><span class="sp-ico" style="background:#4d7c0f">厂</span><div><h4>工厂跟单采购</h4><small>询价比价 · 三单核对 · 生产日报 · 8D</small></div></div>
-          <p>给制造工厂文职岗：多家询价比价表、采购 / 送货 / 发票三单核对、生产日报汇总、出货通知与对账、检验报告与 8D 初稿。</p>
-          <div class="sp-mods"><span>询价比价表</span><span>三单核对</span><span>生产日报</span><span>出货通知与对账</span><span>检验报告 / 8D 初稿</span></div>
-          <a class="sp-link js-staff" data-pkg="gongchang" href="http://39.104.13.3/staff/#/p/gongchang" target="_blank" rel="noopener">立即使用 →</a>
-        </article>
-        <article class="sp-card reveal">
-          <div class="sp-hd"><span class="sp-ico" style="background:#a16207">工</span><div><h4>工程资料标书</h4><small>招标要点 · 标书初稿 · 施工日志 · 资料检查</small></div></div>
-          <p>给建筑 / 装修 / 市政 / 工程公司：招标要点提取与风险清单、标书章节初稿、施工日志与监理月报、资料目录缺项检查、材料询价比价。</p>
-          <div class="sp-mods"><span>招标要点提取</span><span>标书初稿</span><span>施工日志 / 监理月报</span><span>资料目录缺项检查</span><span>材料询价比价</span></div>
-          <a class="sp-link js-staff" data-pkg="gongcheng" href="http://39.104.13.3/staff/#/p/gongcheng" target="_blank" rel="noopener">立即使用 →</a>
-        </article>
-        <article class="sp-card reveal">
-          <div class="sp-hd"><span class="sp-ico" style="background:#7c3aed">照</span><div><h4>工商资质代办</h4><small>材料清单 · 缺件催收 · 申请表填充 · 到期提醒</small></div></div>
-          <p>给工商注册 / 资质 / 许可证代办公司：材料清单匹配、缺件催收话术、申请表字段抽取、进度节点通知、证照到期提醒。</p>
-          <div class="sp-mods"><span>材料清单匹配</span><span>缺件催收话术</span><span>申请表字段抽取</span><span>进度节点通知</span><span>证照到期提醒</span></div>
-          <a class="sp-link js-staff" data-pkg="zizhi" href="http://39.104.13.3/staff/#/p/zizhi" target="_blank" rel="noopener">立即使用 →</a>
-        </article>
-        <article class="sp-card reveal">
-          <div class="sp-hd"><span class="sp-ico" style="background:#b45309">申</span><div><h4>项目申报助理</h4><small>政策匹配打分 · 材料催收 · 申报书初稿</small></div></div>
-          <p>给高新 / 专精特新 / 补贴 / 技改项目申报代理：政策条件匹配打分、材料清单与催收、申报书章节初稿、申报台账与截止提醒。</p>
-          <div class="sp-mods"><span>政策匹配打分</span><span>材料清单与催收</span><span>申报书章节初稿</span><span>申报台账</span></div>
-          <a class="sp-link js-staff" data-pkg="shenbao" href="http://39.104.13.3/staff/#/p/shenbao" target="_blank" rel="noopener">立即使用 →</a>
-        </article>
-        <article class="sp-card reveal">
-          <div class="sp-hd"><span class="sp-ico" style="background:#be185d">权</span><div><h4>知产流程员</h4><small>期限台账 · 通知书摘录 · 补正清单 · 归档</small></div></div>
-          <p>给商标 / 专利 / 软著 / 版权代理机构：期限台账、官方通知书要点摘录、补正材料清单与催收、客户进度通知、卷宗归档命名。</p>
-          <div class="sp-mods"><span>期限台账</span><span>通知书摘录</span><span>补正材料清单</span><span>客户进度通知</span><span>归档命名</span></div>
-          <a class="sp-link js-staff" data-pkg="zhichan" href="http://39.104.13.3/staff/#/p/zhichan" target="_blank" rel="noopener">立即使用 →</a>
-        </article>
-        <article class="sp-card reveal">
-          <div class="sp-hd"><span class="sp-ico" style="background:#6d28d9">聘</span><div><h4>招聘寻访助理</h4><small>JD 拆解 · 简历初筛打分 · 推荐报告 · 邀约</small></div></div>
-          <p>给猎头 / 招聘 RPO / 劳务公司：JD 拆解找搜寻关键词、批量简历打分排序、候选人推荐报告、面试邀约 / BD 邮件、跟进台账。</p>
-          <div class="sp-mods"><span>JD 拆解</span><span>简历初筛打分</span><span>推荐报告</span><span>面试邀约 / BD 邮件</span><span>跟进台账</span></div>
-          <a class="sp-link js-staff" data-pkg="zhaopin" href="http://39.104.13.3/staff/#/p/zhaopin" target="_blank" rel="noopener">立即使用 →</a>
-        </article>
-        <article class="sp-card reveal">
-          <div class="sp-hd"><span class="sp-ico" style="background:#0f766e">规</span><div><h4>资料合规助理</h4><small>首营资料核对 · 效期提醒 · 报告初稿 · 投标清单</small></div></div>
-          <p>给医药 / 器械经销商、检测机构：首营资料齐全性核对、证照效期提醒、缺件催收话术、检验 / 检测报告初稿、投标资料清单。</p>
-          <div class="sp-mods"><span>首营资料核对</span><span>效期提醒</span><span>催收话术</span><span>检验报告初稿</span><span>投标资料清单</span></div>
-          <a class="sp-link js-staff" data-pkg="ziliao" href="http://39.104.13.3/staff/#/p/ziliao" target="_blank" rel="noopener">立即使用 →</a>
-        </article>
-        <article class="sp-card reveal">
-          <div class="sp-hd"><span class="sp-ico" style="background:#475569">勤</span><div><h4>通用 B2B 内勤</h4><small>合同起草 · 录单台账 · 周报 · 会议纪要 · 催款</small></div></div>
-          <p>给任何有销售内勤 / 商务助理 / 行政的公司：合同初稿、录单台账、周报汇总、会议纪要、对账催款提醒。</p>
-          <div class="sp-mods"><span>合同起草</span><span>录单台账</span><span>周报汇总</span><span>会议纪要</span><span>对账催款提醒</span></div>
-          <a class="sp-link js-staff" data-pkg="neiqin" href="http://39.104.13.3/staff/#/p/neiqin" target="_blank" rel="noopener">立即使用 →</a>
-        </article>
+      <div class="emp-mods">
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>催</span></div>
+          <h4>缺票清单与催收</h4>
+          <p>按客户列出的缺票/缺资料明细，生成微信催收消息和电话口播话术。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>发</span></div>
+          <h4>发票入台账</h4>
+          <p>粘贴发票信息，抽取日期、号码、购销方、金额、税额，存进台账并导出 Excel。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>期</span></div>
+          <h4>报税提醒</h4>
+          <p>粘贴客户税种台账（客户,税种,周期,截止日），自动标出已逾期和 30 天内到期的事项。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>提</span></div>
+          <h4>报税期提醒话术</h4>
+          <p>给单个客户生成「本月要交什么税、截止时间、需要确认的事」的提醒消息。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>报</span></div>
+          <h4>客户月度简报</h4>
+          <p>输入收入、成本费用、税金，生成一页客户经营简报（含利润和税负率）。</p>
+        </div>
       </div>
-    </div>
+      <div class="emp-foot">
+        <span class="tag tag-v">适合：代账 / 财税公司</span><span class="tag tag-v">会计 · 客服 · 外勤资料</span>
+      </div>
+    </article>
+    <!-- 货代单证 AI 员工 -->
+    <article class="emp emp-v reveal" style="--c:#0369a1;--c2:#63a2c5;--c-soft:#e6f0f6;--c-line:#b3d2e3">
+      <div class="emp-top">
+        <div class="emp-avatar" aria-hidden="true"><span class="emp-char">运</span></div>
+        <div class="emp-title">
+          <div class="emp-role">国际物流 · 货代单证助理</div>
+          <h3>货代单证 AI 员工</h3>
+          <p class="emp-desc">给货代 / 国际物流 / 报关行用的 AI 助理：把托书和聊天消息抽成结构化单、生成订舱/提单/装箱单/发票模板、核对提单字段差异、答复轨迹查询、做对账和异常清单。操作复核后再提交。</p>
+        </div>
+        <div class="emp-cta">
+          <a class="btn btn-emp js-emp" data-emp="huodai" href="http://39.104.13.3/huodai/" target="_blank" rel="noopener">立即使用 <span aria-hidden="true">→</span></a>
+          <span class="emp-cta-note">需登录密码 · 向管理员获取</span>
+        </div>
+      </div>
+      <div class="emp-mods">
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>托</span></div>
+          <h4>托书抽取</h4>
+          <p>粘贴客户委托书或聊天消息，抽成结构化订舱信息并保存到台账。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>单</span></div>
+          <h4>单证模板</h4>
+          <p>选单据类型，填托书信息，生成订舱申请 / 提单确认稿 / 装箱单 / 商业发票文本。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>核</span></div>
+          <h4>提单字段核对</h4>
+          <p>粘贴委托书字段和提单草稿字段（每行「字段：值」），自动列出不一致和缺失项。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>轨</span></div>
+          <h4>轨迹答复</h4>
+          <p>按当前运输状态，生成给客户的轨迹回复（中文/英文）。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>账</span></div>
+          <h4>对账与异常</h4>
+          <p>粘贴应收应付明细（客户,费用项,应收,应付,备注），按客户汇总并标出异常项。</p>
+        </div>
+      </div>
+      <div class="emp-foot">
+        <span class="tag tag-v">适合：货代 / 国际物流 / 报关行</span><span class="tag tag-v">单证 · 操作 · 客服</span>
+      </div>
+    </article>
+    <!-- 人事薪酬 AI 员工 -->
+    <article class="emp emp-v reveal" style="--c:#0891b2;--c2:#66bbcf;--c-soft:#e6f4f7;--c-line:#b5dee8">
+      <div class="emp-top">
+        <div class="emp-avatar" aria-hidden="true"><span class="emp-char">薪</span></div>
+        <div class="emp-title">
+          <div class="emp-role">人力资源 · 薪酬人事助理</div>
+          <h3>人事薪酬 AI 员工</h3>
+          <p class="emp-desc">给人事代理 / 薪酬外包公司和工厂人事用的 AI 助理：入离职资料核对、工资条答疑、社保增减员提醒、考勤汇总、政策变动通知，都在一个工作台完成。</p>
+        </div>
+        <div class="emp-cta">
+          <a class="btn btn-emp js-emp" data-emp="renshi" href="http://39.104.13.3/renshi/" target="_blank" rel="noopener">立即使用 <span aria-hidden="true">→</span></a>
+          <span class="emp-cta-note">需登录密码 · 向管理员获取</span>
+        </div>
+      </div>
+      <div class="emp-mods">
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>档</span></div>
+          <h4>入离职资料核对</h4>
+          <p>选入职或离职，勾出已有资料，自动列出缺件并生成催收话术。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>薪</span></div>
+          <h4>工资条答疑</h4>
+          <p>把员工对工资条的疑问和明细交给它，生成可直接回复的解释。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>保</span></div>
+          <h4>社保增减员提醒</h4>
+          <p>粘贴增减员台账（姓名,增/减类型,截止日），自动标出已过截止日和即将截止的人。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>勤</span></div>
+          <h4>考勤汇总</h4>
+          <p>粘贴考勤明细（姓名,出勤天数,迟到次数,请假天数,加班小时,缺卡次数），自动汇总并标出异常人员。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>通</span></div>
+          <h4>政策变动通知</h4>
+          <p>输入政策变化要点，生成发给员工或客户的通知草稿。</p>
+        </div>
+      </div>
+      <div class="emp-foot">
+        <span class="tag tag-v">适合：人事代理 / 薪酬外包 / 工厂人事</span><span class="tag tag-v">人事 · 薪酬 · 社保</span>
+      </div>
+    </article>
+    <!-- 门店前台 AI 员工 -->
+    <article class="emp emp-v reveal" style="--c:#e11d48;--c2:#ec738e;--c-soft:#fce8ed;--c-line:#f6bbc8">
+      <div class="emp-top">
+        <div class="emp-avatar" aria-hidden="true"><span class="emp-char">店</span></div>
+        <div class="emp-title">
+          <div class="emp-role">本地门店 · 前台客服助理</div>
+          <h3>门店前台 AI 员工</h3>
+          <p class="emp-desc">给口腔 / 医美 / 教培 / 健身 / 宠物 / 月子中心等本地门店用的 AI 前台：按门店知识库答咨询、批量写预约提醒和回访话术、回复评价、写活动通知、汇总到店日报。涉及诊疗、报价、纠纷的由人确认后发送。</p>
+        </div>
+        <div class="emp-cta">
+          <a class="btn btn-emp js-emp" data-emp="mendian" href="http://39.104.13.3/mendian/" target="_blank" rel="noopener">立即使用 <span aria-hidden="true">→</span></a>
+          <span class="emp-cta-note">需登录密码 · 向管理员获取</span>
+        </div>
+      </div>
+      <div class="emp-mods">
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>答</span></div>
+          <h4>咨询答疑</h4>
+          <p>客户发来咨询时，结合门店知识库生成可直接发送的回复。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>约</span></div>
+          <h4>预约提醒与回访</h4>
+          <p>选场景（咨询答复/预约确认/到店前提醒/到店后回访/复购邀约），生成对应话术。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>评</span></div>
+          <h4>评价回复</h4>
+          <p>输入好评/中评/差评和内容，生成得体的公开回复。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>活</span></div>
+          <h4>活动通知</h4>
+          <p>输入活动信息，生成朋友圈 / 群公告 / 短信版通知文案。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>日</span></div>
+          <h4>到店日报</h4>
+          <p>填今天的预约、到店、新老客和项目情况，生成到店日报和未到店跟进名单。</p>
+        </div>
+      </div>
+      <div class="emp-foot">
+        <span class="tag tag-v">适合：口腔 / 医美 / 教培 / 健身 / 宠物 / 月子中心</span><span class="tag tag-v">咨询 · 预约 · 回访</span>
+      </div>
+    </article>
+    <!-- 本地生活运营 AI 员工 -->
+    <article class="emp emp-v reveal" style="--c:#ea580c;--c2:#f29768;--c-soft:#fdeee7;--c-line:#f9cdb6">
+      <div class="emp-top">
+        <div class="emp-avatar" aria-hidden="true"><span class="emp-char">营</span></div>
+        <div class="emp-title">
+          <div class="emp-role">本地生活 · 团购运营助理</div>
+          <h3>本地生活运营 AI 员工</h3>
+          <p class="emp-desc">给本地生活代运营 / 连锁总部用的 AI 运营：批量写团购套餐上架文案、评价回复、短视频脚本、月度经营报告和达人邀约话术。投放策略与核销数据以平台后台为准。</p>
+        </div>
+        <div class="emp-cta">
+          <a class="btn btn-emp js-emp" data-emp="bendi" href="http://39.104.13.3/bendi/" target="_blank" rel="noopener">立即使用 <span aria-hidden="true">→</span></a>
+          <span class="emp-cta-note">需登录密码 · 向管理员获取</span>
+        </div>
+      </div>
+      <div class="emp-mods">
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>团</span></div>
+          <h4>团购套餐上架文案</h4>
+          <p>输入门店和套餐信息，一次出 5 个标题、6 条卖点、详情页文案和使用规则。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>评</span></div>
+          <h4>批量评价回复</h4>
+          <p>每行一条「门店｜评分｜评价内容」，批量生成对应回复。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>拍</span></div>
+          <h4>短视频脚本 / 口播稿</h4>
+          <p>输入主题、门店、卖点和时长，输出分镜口播脚本。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>报</span></div>
+          <h4>月度经营报告</h4>
+          <p>填曝光、点击、下单、核销、评价、GMV 等数据，自动算转化指标并给出下月建议。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>邀</span></div>
+          <h4>达人邀约话术</h4>
+          <p>输入达人信息和合作方式，生成邀约私信和跟进话术。</p>
+        </div>
+      </div>
+      <div class="emp-foot">
+        <span class="tag tag-v">适合：本地生活代运营 / 连锁总部</span><span class="tag tag-v">运营 · 内容 · 达人</span>
+      </div>
+    </article>
+    <!-- 工厂跟单采购 AI 员工 -->
+    <article class="emp emp-v reveal" style="--c:#4d7c0f;--c2:#91ae6a;--c-soft:#edf2e7;--c-line:#cad8b7">
+      <div class="emp-top">
+        <div class="emp-avatar" aria-hidden="true"><span class="emp-char">厂</span></div>
+        <div class="emp-title">
+          <div class="emp-role">制造行业 · 跟单采购助理</div>
+          <h3>工厂跟单采购 AI 员工</h3>
+          <p class="emp-desc">给制造工厂文职岗（跟单、采购、仓库、计划、质检资料）用的 AI 助理：多家询价比价表、采购/送货/发票三单核对、生产日报汇总、出货通知与对账、检验报告与 8D 初稿。下单与质检判定由人签字。</p>
+        </div>
+        <div class="emp-cta">
+          <a class="btn btn-emp js-emp" data-emp="gongchang" href="http://39.104.13.3/gongchang/" target="_blank" rel="noopener">立即使用 <span aria-hidden="true">→</span></a>
+          <span class="emp-cta-note">需登录密码 · 向管理员获取</span>
+        </div>
+      </div>
+      <div class="emp-mods">
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>价</span></div>
+          <h4>询价比价表</h4>
+          <p>粘贴多家供应商报价（物料,供应商,单价,交期/起订量/备注），自动整理比价表并标出最低价。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>核</span></div>
+          <h4>三单核对</h4>
+          <p>分别粘贴采购单、送货单、发票（物料,数量,单价），自动比对数量、单价、金额差异。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>产</span></div>
+          <h4>生产日报</h4>
+          <p>粘贴车间数据（产线,产品,计划,实际,不良,停机分钟,备注），自动算达成率、不良率并标异常。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>出</span></div>
+          <h4>出货通知与对账</h4>
+          <p>输入客户、订单号和出货明细，生成出货通知和对账明细（自动算金额合计）。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>质</span></div>
+          <h4>检验报告 / 8D 初稿</h4>
+          <p>输入批次、不良现象和初步原因，生成检验报告结论或 8D 报告初稿。</p>
+        </div>
+      </div>
+      <div class="emp-foot">
+        <span class="tag tag-v">适合：制造工厂 / 跟单 / 采购 / 仓库 / 质检</span><span class="tag tag-v">跟单 · 采购 · 生产</span>
+      </div>
+    </article>
+    <!-- 工程资料标书 AI 员工 -->
+    <article class="emp emp-v reveal" style="--c:#a16207;--c2:#c59e65;--c-soft:#f6efe6;--c-line:#e3d0b5">
+      <div class="emp-top">
+        <div class="emp-avatar" aria-hidden="true"><span class="emp-char">工</span></div>
+        <div class="emp-title">
+          <div class="emp-role">建筑工程 · 资料标书助理</div>
+          <h3>工程资料标书 AI 员工</h3>
+          <p class="emp-desc">给建筑 / 装修 / 市政 / 工程公司用的 AI 助理：从招标文件里提取资格条件、评分办法、截标时间等要点和风险清单，起草标书章节、施工日志和监理月报，检查竣工资料缺项，做材料询价比价。签章、报价、终审由人负责。</p>
+        </div>
+        <div class="emp-cta">
+          <a class="btn btn-emp js-emp" data-emp="gongcheng" href="http://39.104.13.3/gongcheng/" target="_blank" rel="noopener">立即使用 <span aria-hidden="true">→</span></a>
+          <span class="emp-cta-note">需登录密码 · 向管理员获取</span>
+        </div>
+      </div>
+      <div class="emp-mods">
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>招</span></div>
+          <h4>招标要点提取</h4>
+          <p>粘贴招标公告/招标文件文字，抽取资格条件、评分办法、截标时间、保证金等要点和风险提示。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>标</span></div>
+          <h4>标书初稿</h4>
+          <p>选章节（投标函/公司简介/技术方案/售后/业绩表），填项目信息，生成初稿。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>志</span></div>
+          <h4>施工日志 / 监理月报</h4>
+          <p>选文档类型，填当天/当月施工情况，生成规范格式的日志或月报。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>检</span></div>
+          <h4>资料目录缺项检查</h4>
+          <p>选工程类型，粘贴已有资料清单，自动列出竣工资料缺哪些。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>价</span></div>
+          <h4>材料询价比价</h4>
+          <p>粘贴多家供应商材料报价（材料,供应商,单价,规格/交期/备注），生成比价表并标出最低价。</p>
+        </div>
+      </div>
+      <div class="emp-foot">
+        <span class="tag tag-v">适合：建筑 / 装修 / 市政 / 监理 / 造价</span><span class="tag tag-v">标书 · 资料 · 施工日志</span>
+      </div>
+    </article>
+    <!-- 工商资质代办 AI 员工 -->
+    <article class="emp emp-v reveal" style="--c:#7c3aed;--c2:#ae85f4;--c-soft:#f2ebfd;--c-line:#d8c4fa">
+      <div class="emp-top">
+        <div class="emp-avatar" aria-hidden="true"><span class="emp-char">照</span></div>
+        <div class="emp-title">
+          <div class="emp-role">工商服务 · 资质代办助理</div>
+          <h3>工商资质代办 AI 员工</h3>
+          <p class="emp-desc">给工商注册 / 资质 / 许可证代办公司用的 AI 助理：按业务类型自动匹配材料清单、核对缺件、抽取申请表字段、通知办理进度、盯住证照到期日。</p>
+        </div>
+        <div class="emp-cta">
+          <a class="btn btn-emp js-emp" data-emp="zizhi" href="http://39.104.13.3/zizhi/" target="_blank" rel="noopener">立即使用 <span aria-hidden="true">→</span></a>
+          <span class="emp-cta-note">需登录密码 · 向管理员获取</span>
+        </div>
+      </div>
+      <div class="emp-mods">
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>单</span></div>
+          <h4>材料清单匹配</h4>
+          <p>选业务类型（注册/许可证/资质/变更/注销），对照已有材料，列出缺件清单。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>催</span></div>
+          <h4>缺件催收话术</h4>
+          <p>给客户生成缺件催收消息（微信/短信），说明为什么需要和截止时间。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>申</span></div>
+          <h4>申请表字段抽取</h4>
+          <p>粘贴客户资料聊天/证照文字，抽出申请表要填的字段，生成可编辑表格。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>进</span></div>
+          <h4>进度节点通知</h4>
+          <p>客户问「办到哪了」时，生成一条清楚的进度通知。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>期</span></div>
+          <h4>证照到期提醒</h4>
+          <p>粘贴客户证照台账（客户,证照名称,到期日），自动标出过期和 30 天内到期的证照。</p>
+        </div>
+      </div>
+      <div class="emp-foot">
+        <span class="tag tag-v">适合：工商注册 / 资质 / 许可证代办</span><span class="tag tag-v">顾问 · 资料 · 客服</span>
+      </div>
+    </article>
+    <!-- 项目申报 AI 员工 -->
+    <article class="emp emp-v reveal" style="--c:#b45309;--c2:#d09466;--c-soft:#f8eee6;--c-line:#e8cbb5">
+      <div class="emp-top">
+        <div class="emp-avatar" aria-hidden="true"><span class="emp-char">申</span></div>
+        <div class="emp-title">
+          <div class="emp-role">政策申报 · 项目申报助理</div>
+          <h3>项目申报 AI 员工</h3>
+          <p class="emp-desc">给高新 / 专精特新 / 补贴 / 技改项目申报代理公司用的 AI 助理：政策条件匹配打分、材料清单与催收、申报书章节初稿、申报台账和截止日提醒。财务数据真实性由企业确认。</p>
+        </div>
+        <div class="emp-cta">
+          <a class="btn btn-emp js-emp" data-emp="shenbao" href="http://39.104.13.3/shenbao/" target="_blank" rel="noopener">立即使用 <span aria-hidden="true">→</span></a>
+          <span class="emp-cta-note">需登录密码 · 向管理员获取</span>
+        </div>
+      </div>
+      <div class="emp-mods">
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>配</span></div>
+          <h4>政策匹配打分</h4>
+          <p>粘贴政策条件和企业数据，逐项比对，列出达标/未达标/需人工确认的差距。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>单</span></div>
+          <h4>材料清单与催收</h4>
+          <p>选申报类型，对照已有材料列出缺件，并生成催收话术。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>稿</span></div>
+          <h4>申报书章节初稿</h4>
+          <p>选一个章节，填企业信息，生成申报书章节初稿。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>台</span></div>
+          <h4>申报台账</h4>
+          <p>粘贴申报台账（客户,项目,阶段,截止日,负责人,预计金额），汇总阶段分布并标出临近截止项。</p>
+        </div>
+      </div>
+      <div class="emp-foot">
+        <span class="tag tag-v">适合：高新 / 专精特新 / 补贴 / 技改申报代理</span><span class="tag tag-v">申报 · 资料 · 台账</span>
+      </div>
+    </article>
+    <!-- 知产流程 AI 员工 -->
+    <article class="emp emp-v reveal" style="--c:#be185d;--c2:#d7709b;--c-soft:#f8e8ef;--c-line:#ecbace">
+      <div class="emp-top">
+        <div class="emp-avatar" aria-hidden="true"><span class="emp-char">权</span></div>
+        <div class="emp-title">
+          <div class="emp-role">知识产权 · 流程管理助理</div>
+          <h3>知产流程 AI 员工</h3>
+          <p class="emp-desc">给商标 / 专利 / 软著 / 版权代理机构用的 AI 助理：盯期限台账、摘录官方通知书要点、生成补正材料清单和客户催收、写进度通知、做卷宗归档命名。检索结论和法律意见由代理人签字负责。</p>
+        </div>
+        <div class="emp-cta">
+          <a class="btn btn-emp js-emp" data-emp="zhichan" href="http://39.104.13.3/zhichan/" target="_blank" rel="noopener">立即使用 <span aria-hidden="true">→</span></a>
+          <span class="emp-cta-note">需登录密码 · 向管理员获取</span>
+        </div>
+      </div>
+      <div class="emp-mods">
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>期</span></div>
+          <h4>期限台账</h4>
+          <p>粘贴案件期限（案件/客户,类型,事项,期限日,负责人），标出已过期限和 30 天内到期的案件。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>通</span></div>
+          <h4>通知书摘录</h4>
+          <p>粘贴官方通知书文字，摘出类型、申请号、名称、期限和要点摘要。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>补</span></div>
+          <h4>补正材料清单</h4>
+          <p>输入补正/驳回的问题，生成补正清单和给客户的催收消息。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>通</span></div>
+          <h4>客户进度通知</h4>
+          <p>向客户同步案件进展、结果和下一步要配合的事。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>归</span></div>
+          <h4>归档命名</h4>
+          <p>输入案件号、客户、日期和材料清单，生成规范文件名和卷宗目录。</p>
+        </div>
+      </div>
+      <div class="emp-foot">
+        <span class="tag tag-v">适合：商标 / 专利 / 软著 / 版权代理</span><span class="tag tag-v">流程 · 期限 · 归档</span>
+      </div>
+    </article>
+    <!-- 招聘寻访 AI 员工 -->
+    <article class="emp emp-v reveal" style="--c:#6d28d9;--c2:#a47ae7;--c-soft:#f0eafb;--c-line:#d3bef4">
+      <div class="emp-top">
+        <div class="emp-avatar" aria-hidden="true"><span class="emp-char">聘</span></div>
+        <div class="emp-title">
+          <div class="emp-role">人力资源 · 招聘寻访助理</div>
+          <h3>招聘寻访 AI 员工</h3>
+          <p class="emp-desc">给猎头 / 招聘 RPO / 劳务公司用的 AI 助理：拆解 JD 找搜寻关键词、批量给简历打分排序、写候选人推荐报告、生成面试邀约/BD 邮件/入职回访、管跟进台账。电话沟通和 offer 谈判由顾问完成。</p>
+        </div>
+        <div class="emp-cta">
+          <a class="btn btn-emp js-emp" data-emp="zhaopin" href="http://39.104.13.3/zhaopin/" target="_blank" rel="noopener">立即使用 <span aria-hidden="true">→</span></a>
+          <span class="emp-cta-note">需登录密码 · 向管理员获取</span>
+        </div>
+      </div>
+      <div class="emp-mods">
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>拆</span></div>
+          <h4>JD 拆解</h4>
+          <p>把职位描述拆成硬性条件、加分项、搜寻关键词、目标公司、电话卖点和初筛必问。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>筛</span></div>
+          <h4>简历初筛打分</h4>
+          <p>填岗位关键词和门槛，粘贴候选人清单（每行一人），自动打分排序，标出推荐/可沟通/暂不推荐。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>推</span></div>
+          <h4>推荐报告</h4>
+          <p>输入候选人情况和岗位，生成给客户的标准化推荐报告。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>约</span></div>
+          <h4>面试邀约 / BD 邮件</h4>
+          <p>选类型（面试邀约/二面/offer 沟通/BD 开发信/入职回访），生成消息。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>跟</span></div>
+          <h4>跟进台账</h4>
+          <p>粘贴候选人/客户跟进台账（对象,职位,公司,阶段,下次跟进日,负责人），汇总阶段并提醒今日/逾期跟进。</p>
+        </div>
+      </div>
+      <div class="emp-foot">
+        <span class="tag tag-v">适合：猎头 / 招聘 RPO / 劳务公司</span><span class="tag tag-v">寻访 · 初筛 · 跟进</span>
+      </div>
+    </article>
+    <!-- 资料合规 AI 员工 -->
+    <article class="emp emp-v reveal" style="--c:#0f766e;--c2:#6aaaa5;--c-soft:#e7f1f0;--c-line:#b7d6d4">
+      <div class="emp-top">
+        <div class="emp-avatar" aria-hidden="true"><span class="emp-char">规</span></div>
+        <div class="emp-title">
+          <div class="emp-role">医药合规 · 资料质管助理</div>
+          <h3>资料合规 AI 员工</h3>
+          <p class="emp-desc">给医药/器械经销商、检测机构用的 AI 助理：首营资料齐全性核对、证照效期提醒、缺件催收话术、检验/检测报告初稿、投标资料清单。合规负责人审核签字后生效。</p>
+        </div>
+        <div class="emp-cta">
+          <a class="btn btn-emp js-emp" data-emp="ziliao" href="http://39.104.13.3/ziliao/" target="_blank" rel="noopener">立即使用 <span aria-hidden="true">→</span></a>
+          <span class="emp-cta-note">需登录密码 · 向管理员获取</span>
+        </div>
+      </div>
+      <div class="emp-mods">
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>首</span></div>
+          <h4>首营资料核对</h4>
+          <p>选首营类型（供货商/购货商/首营品种），勾出已有资料，自动列出缺失项。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>期</span></div>
+          <h4>效期提醒</h4>
+          <p>粘贴资料/证照台账（资料名,编号,所属单位,到期日），标出已过期和 30 天内到期的资料。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>催</span></div>
+          <h4>催收话术</h4>
+          <p>输入缺件明细和截止时间，生成给供货商/购货商的资料催收消息。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>检</span></div>
+          <h4>检验报告初稿</h4>
+          <p>输入样品、检验项目、依据和结果，生成检验/检测报告初稿。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>标</span></div>
+          <h4>投标资料清单</h4>
+          <p>粘贴已有的投标资料清单，自动列出还缺哪些常用投标资料。</p>
+        </div>
+      </div>
+      <div class="emp-foot">
+        <span class="tag tag-v">适合：医药 / 器械经销商 / 检测机构</span><span class="tag tag-v">首营 · 效期 · 合规</span>
+      </div>
+    </article>
+    <!-- 通用内勤 AI 员工 -->
+    <article class="emp emp-v reveal" style="--c:#475569;--c2:#8d96a2;--c-soft:#edeef0;--c-line:#c8ccd2">
+      <div class="emp-top">
+        <div class="emp-avatar" aria-hidden="true"><span class="emp-char">勤</span></div>
+        <div class="emp-title">
+          <div class="emp-role">通用办公 · 商务内勤助理</div>
+          <h3>通用内勤 AI 员工</h3>
+          <p class="emp-desc">给任何有销售内勤 / 商务助理 / 行政的公司用的 AI 内勤：起草采购/销售/服务合同和保密协议初稿、把合同订单信息抽成台账、汇总周报、整理会议纪要、生成对账催款提醒。签署、付款与法务审核由人负责。</p>
+        </div>
+        <div class="emp-cta">
+          <a class="btn btn-emp js-emp" data-emp="neiqin" href="http://39.104.13.3/neiqin/" target="_blank" rel="noopener">立即使用 <span aria-hidden="true">→</span></a>
+          <span class="emp-cta-note">需登录密码 · 向管理员获取</span>
+        </div>
+      </div>
+      <div class="emp-mods">
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>合</span></div>
+          <h4>合同起草</h4>
+          <p>选合同类型，填关键条款，生成合同初稿（须法务/负责人审核后签署）。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>录</span></div>
+          <h4>录单台账</h4>
+          <p>粘贴合同/订单信息或聊天内容，抽成台账行（客户、合同号、标的、金额、日期、付款节点），可保存并导出 Excel。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>周</span></div>
+          <h4>周报汇总</h4>
+          <p>粘贴各成员周报或工作条目，汇总成一份团队周报和下步计划。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>会</span></div>
+          <h4>会议纪要</h4>
+          <p>粘贴会议记录/转写文字，整理成结构化纪要和待办清单。</p>
+        </div>
+        <div class="mod">
+          <div class="mod-ico" aria-hidden="true"><span>催</span></div>
+          <h4>对账催款提醒</h4>
+          <p>输入客户、账单明细和逾期天数，生成第一/二/三次催款话术（自动算合计）。</p>
+        </div>
+      </div>
+      <div class="emp-foot">
+        <span class="tag tag-v">适合：任何有销售内勤 / 行政 / 商务助理的公司</span><span class="tag tag-v">合同 · 台账 · 周报</span>
+      </div>
+    </article>
 
     <p class="more-note reveal">更多 AI 员工正在上岗中……</p>
   </div>
@@ -312,7 +804,7 @@
       <div class="step reveal">
         <div class="step-num">1</div>
         <h3>打开 AI 员工</h3>
-        <p>在上面选电商或外贸，点「立即使用」，浏览器直接打开系统。</p>
+        <p>在上面选一位 AI 员工（电商、外贸或任一行业助理），点「立即使用」，浏览器直接打开系统。</p>
       </div>
       <div class="step reveal">
         <div class="step-num">2</div>
